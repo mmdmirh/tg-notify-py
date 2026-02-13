@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "tg-notify-py"
+version = "0.1.0"
+description = "A lightweight Python library to send notifications and log messages to Telegram."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "mmdmirh"}
+]
+keywords = ["telegram", "notifications", "logging", "alerts", "bot"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Communications :: Chat",
+    "Topic :: System :: Logging",
+    "Topic :: System :: Monitoring",
+]
+
+dependencies = [
+    "requests>=2.25.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/mmdmirh/tg-notify-py"
+Repository = "https://github.com/mmdmirh/tg-notify-py"
+Issues = "https://github.com/mmdmirh/tg-notify-py/issues"
+
+[tool.setuptools.packages.find]
+include = ["tg_notify*"]
